@@ -1,4 +1,4 @@
-from math import isqrt
+from math import isqrt, cos, sin
 
 def is_prime(n: int) -> bool:
     if n < 2:
@@ -16,6 +16,12 @@ def first_n_primes(n: int):
         candidate += 1
 
     return primes
+
+def get_coors(p: int) -> tuple:
+    x = round(p * cos(p))
+    y = round(p * sin(p))
+
+    return (x, y)
 
 if __name__ == "__main__":
     primes = first_n_primes(10)
