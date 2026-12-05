@@ -1,4 +1,4 @@
-from formulas import first_n_primes, get_coors
+from utils.formulas import first_n_primes, get_coors
 
 def display_canvas():
     primes = first_n_primes(2000)
